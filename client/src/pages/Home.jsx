@@ -4,6 +4,7 @@ import Hero from '../components/home/Hero'
 import Features from '../components/Features'
 import Testimonial from '../components/Testimonial'
 import CallToAction from '../components/CallToAction'
+import Footer from '../components/Footer'
 
 const Home = () => {
     return (
@@ -13,7 +14,7 @@ const Home = () => {
             <Features />
             <Testimonial />
             <CallToAction />
-
+            <Footer />
         </div>
     )
 }
