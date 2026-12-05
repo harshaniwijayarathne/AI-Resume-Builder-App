@@ -4,3 +4,9 @@
 * {
   font-family: "Winky Rough", sans-serif;
 }
+
+@layer base {
+  button {
+    @apply cursor-pointer;
+  }
+}
