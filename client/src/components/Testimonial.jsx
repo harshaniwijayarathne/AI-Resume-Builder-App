@@ -1,4 +1,6 @@
 import React from 'react'
+import { BookUser as BookUserIcon } from 'lucide-react'
+import Title from './Title'
 
 
 const Testimonial = () => {
